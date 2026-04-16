@@ -48,6 +48,7 @@ export default function MainApp() {
         </nav>
 
         <main style={styles.main}>
+          <div style={styles.contentShell}>
           <Routes>
             <Route
               path="/"
@@ -83,6 +84,7 @@ export default function MainApp() {
             />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          </div>
         </main>
       </div>
     </Router>
@@ -93,47 +95,66 @@ const styles = {
   app: {
     minHeight: "100vh",
     background:
-      "radial-gradient(circle at top left, #fff7e8 0%, #f3f7fb 38%, #e5eef8 100%)",
-    color: "#193046",
-    fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif"
+      "radial-gradient(circle at 8% 8%, #fff8db 0%, #edf5ff 34%, #e0edff 68%, #d4e4ff 100%)",
+    color: "#102a43",
+    fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
+    position: "relative"
   },
   nav: {
     display: "flex",
     justifyContent: "space-between",
     alignItems: "center",
-    padding: "24px 40px",
-    borderBottom: "1px solid rgba(25, 48, 70, 0.08)",
-    backgroundColor: "rgba(255,255,255,0.76)",
-    backdropFilter: "blur(10px)"
+    padding: "20px 36px",
+    borderBottom: "1px solid rgba(16,42,67,0.1)",
+    backgroundColor: "rgba(255,255,255,0.72)",
+    backdropFilter: "blur(14px)",
+    position: "sticky",
+    top: 0,
+    zIndex: 20
   },
   kicker: {
     margin: 0,
-    fontSize: "0.78rem",
+    fontSize: "0.75rem",
     textTransform: "uppercase",
-    letterSpacing: "0.16em",
-    color: "#8f6c2b"
+    letterSpacing: "0.18em",
+    color: "#7d5b18",
+    fontWeight: 700
   },
   brand: {
-    margin: "8px 0 0",
-    fontSize: "2rem"
+    margin: "6px 0 0",
+    fontSize: "2rem",
+    letterSpacing: "-0.02em"
   },
   links: {
     display: "flex",
-    gap: "18px"
+    gap: "12px",
+    alignItems: "center",
+    flexWrap: "wrap",
+    justifyContent: "flex-end"
   },
   link: {
-    color: "#193046",
+    color: "#163657",
     textDecoration: "none",
-    fontWeight: 700
+    fontWeight: 700,
+    padding: "10px 14px",
+    borderRadius: "999px",
+    backgroundColor: "rgba(255,255,255,0.62)",
+    border: "1px solid rgba(22,54,87,0.12)"
   },
   logoutButton: {
-    border: "none",
-    background: "transparent",
-    color: "#193046",
+    border: "1px solid rgba(22,54,87,0.18)",
+    background: "linear-gradient(135deg, #f4f8ff, #ffffff)",
+    color: "#163657",
     fontWeight: 700,
-    cursor: "pointer"
+    cursor: "pointer",
+    borderRadius: "999px",
+    padding: "10px 14px"
   },
   main: {
-    padding: "32px 40px 48px"
+    padding: "30px 28px 48px"
+  },
+  contentShell: {
+    width: "min(1120px, 100%)",
+    margin: "0 auto"
   }
 };

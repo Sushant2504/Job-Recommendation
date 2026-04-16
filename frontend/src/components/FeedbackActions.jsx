@@ -40,16 +40,17 @@ const styles = {
   button: {
     padding: "10px 14px",
     borderRadius: "999px",
-    border: "1px solid #b7c7d6",
-    backgroundColor: "white",
-    cursor: "pointer"
+    border: "1px solid #9db4c8",
+    backgroundColor: "rgba(255,255,255,0.88)",
+    cursor: "pointer",
+    fontWeight: 600
   },
   primary: {
-    backgroundColor: "#204969",
-    borderColor: "#204969",
+    background: "linear-gradient(130deg, #1f4f77, #113452)",
+    borderColor: "#123a5b",
     color: "white"
   },
   muted: {
-    backgroundColor: "#eef3f8"
+    backgroundColor: "#e8eef5"
   }
 };

@@ -293,42 +293,64 @@ const styles = {
     display: "flex",
     justifyContent: "space-between",
     gap: "24px",
-    padding: "28px",
-    borderRadius: "24px",
-    background: "linear-gradient(135deg, #2f3d1c, #627d32)",
+    padding: "30px",
+    borderRadius: "28px",
+    background: "linear-gradient(135deg, #304a20 0%, #4f7330 48%, #6d8f42 100%)",
     color: "white",
-    alignItems: "center"
+    alignItems: "center",
+    boxShadow: "0 26px 50px rgba(41, 64, 25, 0.26)"
   },
-  kicker: { margin: 0, textTransform: "uppercase", letterSpacing: "0.14em", fontSize: "0.78rem", opacity: 0.85 },
+  kicker: { margin: 0, textTransform: "uppercase", letterSpacing: "0.16em", fontSize: "0.75rem", opacity: 0.88 },
   title: { margin: "10px 0", fontSize: "2rem" },
   copy: { margin: 0, maxWidth: "760px", lineHeight: 1.6, opacity: 0.92 },
-  status: { padding: "12px 16px", borderRadius: "18px", backgroundColor: "rgba(255,255,255,0.15)" },
+  status: {
+    padding: "12px 16px",
+    borderRadius: "18px",
+    backgroundColor: "rgba(255,255,255,0.18)",
+    border: "1px solid rgba(255,255,255,0.25)"
+  },
   card: {
     padding: "24px",
     borderRadius: "24px",
-    backgroundColor: "rgba(255,255,255,0.82)",
+    background:
+      "linear-gradient(160deg, rgba(255,255,255,0.9), rgba(243,249,237,0.86))",
+    border: "1px solid rgba(49,79,30,0.12)",
+    boxShadow: "0 16px 34px rgba(47, 71, 27, 0.09)",
     display: "grid",
     gap: "16px"
   },
   grid: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "14px" },
-  input: { padding: "12px 14px", borderRadius: "12px", border: "1px solid #c9d6e2" },
-  textarea: { padding: "14px", borderRadius: "14px", border: "1px solid #c9d6e2", resize: "vertical" },
+  input: {
+    padding: "12px 14px",
+    borderRadius: "12px",
+    border: "1px solid #c8d8b9",
+    backgroundColor: "rgba(255,255,255,0.9)"
+  },
+  textarea: {
+    padding: "14px",
+    borderRadius: "14px",
+    border: "1px solid #c8d8b9",
+    resize: "vertical",
+    backgroundColor: "rgba(255,255,255,0.9)"
+  },
   primaryButton: {
     width: "fit-content",
     padding: "12px 18px",
     borderRadius: "999px",
     border: "none",
-    backgroundColor: "#314f1e",
+    background: "linear-gradient(135deg, #355623, #27431a)",
     color: "white",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 700
   },
   secondaryButton: {
     padding: "10px 18px",
     borderRadius: "999px",
     border: "1px solid #adc29c",
-    backgroundColor: "white",
+    backgroundColor: "rgba(255,255,255,0.8)",
     color: "#314f1e",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 700
   },
   row: { display: "flex", justifyContent: "space-between", gap: "12px", alignItems: "center" },
   list: { display: "grid", gap: "14px" },
@@ -339,21 +361,22 @@ const styles = {
     alignItems: "flex-start",
     padding: "18px",
     borderRadius: "18px",
-    backgroundColor: "#f8fbf3",
-    border: "1px solid rgba(49,79,30,0.1)"
+    background:
+      "linear-gradient(135deg, rgba(248,252,242,0.95), rgba(240,247,231,0.95))",
+    border: "1px solid rgba(49,79,30,0.14)"
   },
   meta: { margin: "6px 0", color: "#5f6f52" },
   pill: {
     padding: "6px 12px",
     borderRadius: "999px",
-    backgroundColor: "#e6f0d9",
+    backgroundColor: "#dceac7",
     color: "#314f1e",
     fontWeight: 700
   },
   secondaryPill: {
     padding: "6px 12px",
     borderRadius: "999px",
-    backgroundColor: "#f1f4e8",
+    backgroundColor: "#eef3e1",
     color: "#4e5e2d",
     fontWeight: 700
   },

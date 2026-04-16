@@ -249,23 +249,30 @@ const styles = {
   kicker: {
     margin: 0,
     textTransform: "uppercase",
-    letterSpacing: "0.14em",
-    color: "#8a6a2d",
-    fontSize: "0.78rem"
+    letterSpacing: "0.16em",
+    color: "#7a5a19",
+    fontSize: "0.75rem",
+    fontWeight: 700
   },
   title: {
-    margin: "8px 0 0"
+    margin: "8px 0 0",
+    fontSize: "1.9rem",
+    color: "#123958"
   },
   status: {
     padding: "12px 16px",
     borderRadius: "999px",
     backgroundColor: "#e9f7ef",
-    color: "#23603b"
+    color: "#23603b",
+    border: "1px solid #b9deca"
   },
   card: {
     padding: "24px",
     borderRadius: "24px",
-    backgroundColor: "rgba(255,255,255,0.8)",
+    background:
+      "linear-gradient(155deg, rgba(255,255,255,0.9), rgba(240,246,255,0.86))",
+    border: "1px solid rgba(19,58,93,0.12)",
+    boxShadow: "0 16px 32px rgba(19,58,93,0.09)",
     display: "grid",
     gap: "18px"
   },
@@ -281,13 +288,15 @@ const styles = {
   input: {
     padding: "12px 14px",
     borderRadius: "12px",
-    border: "1px solid #c9d6e2"
+    border: "1px solid #c8d8e8",
+    backgroundColor: "rgba(255,255,255,0.9)"
   },
   textarea: {
     padding: "14px",
     borderRadius: "14px",
-    border: "1px solid #c9d6e2",
-    resize: "vertical"
+    border: "1px solid #c8d8e8",
+    resize: "vertical",
+    backgroundColor: "rgba(255,255,255,0.9)"
   },
   resumeRow: {
     display: "flex",
@@ -310,16 +319,18 @@ const styles = {
     padding: "12px 20px",
     borderRadius: "999px",
     border: "none",
-    backgroundColor: "#204969",
+    background: "linear-gradient(130deg, #1f4f77, #113452)",
     color: "white",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 700
   },
   secondaryButton: {
     padding: "10px 18px",
     borderRadius: "999px",
     border: "1px solid #9db0c1",
-    backgroundColor: "white",
+    backgroundColor: "rgba(255,255,255,0.84)",
     color: "#204969",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 700
   }
 };

@@ -70,22 +70,27 @@ const styles = {
     justifyContent: "space-between",
     alignItems: "center",
     gap: "24px",
-    padding: "28px",
-    borderRadius: "24px",
-    backgroundColor: "rgba(255,255,255,0.78)"
+    padding: "30px",
+    borderRadius: "26px",
+    background: "linear-gradient(145deg, rgba(255,255,255,0.9), rgba(240,246,255,0.86))",
+    border: "1px solid rgba(19,58,93,0.12)",
+    boxShadow: "0 18px 34px rgba(19,58,93,0.1)"
   },
   title: {
     margin: "6px 0",
-    fontSize: "2rem"
+    fontSize: "2rem",
+    color: "#123a5c"
   },
   meta: {
     margin: 0,
-    color: "#4d6478"
+    color: "#4d6478",
+    fontWeight: 500
   },
   section: {
     padding: "24px",
     borderRadius: "20px",
-    backgroundColor: "rgba(255,255,255,0.78)"
+    background: "linear-gradient(145deg, rgba(255,255,255,0.9), rgba(245,249,255,0.85))",
+    border: "1px solid rgba(19,58,93,0.11)"
   },
   description: {
     lineHeight: 1.7
@@ -100,9 +105,9 @@ const styles = {
     gap: "6px",
     padding: "16px",
     borderRadius: "16px",
-    backgroundColor: "#f8fbff",
+    background: "linear-gradient(145deg, #f8fbff, #edf4fc)",
     color: "#193046",
     textDecoration: "none",
-    border: "1px solid rgba(25,48,70,0.08)"
+    border: "1px solid rgba(25,48,70,0.11)"
   }
 };

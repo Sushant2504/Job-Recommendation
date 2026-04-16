@@ -31,10 +31,11 @@ export default function RecommendationCard({ job, userId, onFeedbackSubmitted })
 
 const styles = {
   card: {
-    padding: "18px 20px",
+    padding: "20px 22px",
     borderRadius: "18px",
-    backgroundColor: "#f9fbff",
-    border: "1px solid rgba(25, 48, 70, 0.08)",
+    background: "linear-gradient(145deg, #f9fbff, #edf5ff)",
+    border: "1px solid rgba(25, 48, 70, 0.1)",
+    boxShadow: "0 12px 26px rgba(22,54,87,0.08)",
     display: "grid",
     gap: "16px"
   },
@@ -53,15 +54,15 @@ const styles = {
   pill: {
     padding: "6px 12px",
     borderRadius: "999px",
-    backgroundColor: "#e7f0fb",
-    color: "#204969",
+    backgroundColor: "#dceafb",
+    color: "#18466d",
     fontWeight: 700
   },
   badge: {
     padding: "6px 12px",
     borderRadius: "999px",
-    backgroundColor: "#eef5df",
-    color: "#496221",
+    backgroundColor: "#e7f0d3",
+    color: "#426118",
     fontWeight: 700
   },
   meta: {
@@ -79,6 +80,11 @@ const styles = {
   link: {
     textDecoration: "none",
     color: "#204969",
-    fontWeight: 700
+    fontWeight: 700,
+    border: "1px solid rgba(32,73,105,0.2)",
+    backgroundColor: "rgba(255,255,255,0.85)",
+    borderRadius: "999px",
+    padding: "10px 14px",
+    alignSelf: "flex-start"
   }
 };

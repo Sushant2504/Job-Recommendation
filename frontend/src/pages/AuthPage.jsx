@@ -161,44 +161,75 @@ export default function AuthPage({ mode, session, onSessionChange }) {
 }
 
 const styles = {
-  page: { display: "grid", placeItems: "center", minHeight: "70vh" },
+  page: { display: "grid", placeItems: "center", minHeight: "72vh", padding: "20px" },
   card: {
     width: "min(520px, 100%)",
-    padding: "28px",
-    borderRadius: "24px",
-    backgroundColor: "rgba(255,255,255,0.84)",
+    padding: "34px",
+    borderRadius: "28px",
+    background:
+      "linear-gradient(155deg, rgba(255,255,255,0.9) 0%, rgba(244,249,255,0.85) 100%)",
+    border: "1px solid rgba(26, 54, 87, 0.1)",
+    boxShadow: "0 24px 50px rgba(22,54,87,0.14)",
     display: "grid",
-    gap: "16px"
+    gap: "18px"
   },
-  kicker: { margin: 0, textTransform: "uppercase", letterSpacing: "0.14em", color: "#8a6a2d", fontSize: "0.78rem" },
-  title: { margin: 0 },
-  copy: { margin: 0, color: "#52687b", lineHeight: 1.6 },
-  form: { display: "grid", gap: "12px" },
-  input: { padding: "12px 14px", borderRadius: "12px", border: "1px solid #c9d6e2" },
+  kicker: {
+    margin: 0,
+    textTransform: "uppercase",
+    letterSpacing: "0.16em",
+    color: "#7a5a19",
+    fontSize: "0.75rem",
+    fontWeight: 700
+  },
+  title: { margin: 0, fontSize: "1.75rem", letterSpacing: "-0.01em", color: "#133a5d" },
+  copy: { margin: 0, color: "#4f6880", lineHeight: 1.7 },
+  form: { display: "grid", gap: "14px" },
+  input: {
+    padding: "13px 15px",
+    borderRadius: "12px",
+    border: "1px solid #c6d6e6",
+    backgroundColor: "rgba(255,255,255,0.92)",
+    color: "#14385b"
+  },
   primaryButton: {
-    padding: "12px 18px",
+    padding: "12px 20px",
     borderRadius: "999px",
     border: "none",
-    backgroundColor: "#204969",
+    background: "linear-gradient(130deg, #1f4f77, #113452)",
     color: "white",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 700
   },
   secondaryButton: {
-    padding: "10px 18px",
+    padding: "11px 18px",
     borderRadius: "999px",
-    border: "1px solid #9db0c1",
-    backgroundColor: "white",
+    border: "1px solid #9cb3c9",
+    backgroundColor: "rgba(255,255,255,0.8)",
     color: "#204969",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 600
   },
   resetButton: {
-    padding: "10px 18px",
+    padding: "11px 18px",
     borderRadius: "999px",
-    border: "1px solid #d8b4bf",
-    backgroundColor: "#fff5f7",
+    border: "1px solid #dfb8c1",
+    backgroundColor: "#fff4f6",
     color: "#8b1e3f",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 600
   },
-  error: { margin: 0, color: "#8b1e3f" },
-  status: { margin: 0, color: "#23603b" }
+  error: {
+    margin: 0,
+    color: "#8b1e3f",
+    padding: "10px 12px",
+    borderRadius: "10px",
+    backgroundColor: "#fdecef"
+  },
+  status: {
+    margin: 0,
+    color: "#1f633d",
+    padding: "10px 12px",
+    borderRadius: "10px",
+    backgroundColor: "#e8f5ee"
+  }
 };

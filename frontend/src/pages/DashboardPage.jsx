@@ -55,23 +55,25 @@ const styles = {
     display: "flex",
     justifyContent: "space-between",
     gap: "24px",
-    padding: "28px",
-    borderRadius: "24px",
-    background: "linear-gradient(135deg, #16324f, #2e5b87)",
+    padding: "32px",
+    borderRadius: "28px",
+    background: "linear-gradient(135deg, #0f2f4f 0%, #2c5f90 52%, #3f77ab 100%)",
     color: "white",
-    alignItems: "center"
+    alignItems: "center",
+    boxShadow: "0 24px 52px rgba(13, 42, 72, 0.3)"
   },
   kicker: {
     margin: 0,
     textTransform: "uppercase",
-    letterSpacing: "0.14em",
-    fontSize: "0.78rem",
-    opacity: 0.85
+    letterSpacing: "0.16em",
+    fontSize: "0.75rem",
+    opacity: 0.88
   },
   title: {
     margin: "10px 0",
     maxWidth: "700px",
-    fontSize: "2rem"
+    fontSize: "2rem",
+    lineHeight: 1.15
   },
   body: {
     margin: 0,
@@ -81,12 +83,14 @@ const styles = {
   },
   alertBadge: {
     minWidth: "140px",
-    padding: "18px",
-    borderRadius: "20px",
-    backgroundColor: "rgba(255,255,255,0.14)",
+    padding: "20px",
+    borderRadius: "22px",
+    backgroundColor: "rgba(255,255,255,0.16)",
+    border: "1px solid rgba(255,255,255,0.24)",
     textAlign: "center",
     display: "grid",
-    gap: "6px"
+    gap: "6px",
+    boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.12)"
   },
   notificationSection: {
     display: "grid",
@@ -95,7 +99,9 @@ const styles = {
   notificationCard: {
     padding: "16px 18px",
     borderRadius: "16px",
-    backgroundColor: "rgba(255,255,255,0.75)",
-    border: "1px solid rgba(25,48,70,0.08)"
+    background:
+      "linear-gradient(135deg, rgba(255,255,255,0.88), rgba(241,247,255,0.86))",
+    border: "1px solid rgba(19,58,93,0.12)",
+    boxShadow: "0 10px 24px rgba(19,58,93,0.08)"
   }
 };

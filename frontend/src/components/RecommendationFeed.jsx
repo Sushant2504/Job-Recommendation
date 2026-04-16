@@ -78,7 +78,10 @@ const styles = {
   section: {
     padding: "24px",
     borderRadius: "24px",
-    backgroundColor: "rgba(255,255,255,0.78)",
+    background:
+      "linear-gradient(145deg, rgba(255,255,255,0.9), rgba(240,247,255,0.85))",
+    border: "1px solid rgba(19,58,93,0.12)",
+    boxShadow: "0 16px 34px rgba(19,58,93,0.09)",
     display: "grid",
     gap: "18px"
   },
@@ -90,15 +93,16 @@ const styles = {
   },
   caption: {
     margin: "6px 0 0",
-    color: "#5e7284"
+    color: "#4f6780"
   },
   button: {
     padding: "12px 18px",
     borderRadius: "999px",
-    border: "1px solid #9db0c1",
-    backgroundColor: "white",
+    border: "1px solid #8da8c0",
+    backgroundColor: "rgba(255,255,255,0.84)",
     color: "#204969",
-    cursor: "pointer"
+    cursor: "pointer",
+    fontWeight: 700
   },
   list: {
     display: "grid",
