@@ -1,0 +1,7 @@
+sentence-transformers
+scikit-learn
+numpy
+faiss-cpu
+pymupdf
+fastapi
+uvicorn
